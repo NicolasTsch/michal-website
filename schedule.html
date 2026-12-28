@@ -59,6 +59,13 @@
       color: var(--text-muted);
     }
 
+    .event-card__date .month-year--lg {
+      font-size: 0.82rem;
+      letter-spacing: 0.1em;
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+
     .event-card__body h3 {
       font-size: 1.3rem;
       font-weight: 500;
@@ -252,50 +259,6 @@
       <!-- ── Concerts ── -->
       <div class="sched-panel active" id="panel-concerts">
 
-        <!-- Dec 9 -->
-        <div class="event-card fade-in">
-          <div class="event-card__date">
-            <div class="day">9</div>
-            <div class="month-year">December 2026</div>
-          </div>
-          <div class="event-card__body">
-            <h3>Bournemouth Symphony Orchestra – Winter Warmers</h3>
-            <div class="event-card__meta">
-              <span>7:30 pm · Lighthouse, Poole, United Kingdom</span>
-            </div>
-            <ul class="programme-list">
-              <li><strong>Corelli</strong>: Concerto Grosso 'Christmas Concerto'</li>
-              <li><strong>Vivaldi</strong>: Autumn &amp; Winter from The Four Seasons (Violin/Director: Maria Włoszczowska)</li>
-              <li><strong>Mussorgsky</strong>: A Night on the Bare Mountain</li>
-              <li><strong>Tchaikovsky</strong>: The Nutcracker Suite</li>
-            </ul>
-          </div>
-          <div class="event-card__cta">
-            <a href="https://bsolive.com/events/winter-warmers/" target="_blank" rel="noopener" class="btn btn--outline" style="font-size: 0.7rem; padding: 0.6rem 1.2rem;">Details</a>
-          </div>
-        </div>
-
-        <!-- Dec 18-21 -->
-        <div class="event-card fade-in">
-          <div class="event-card__date">
-            <div class="day day--range">
-              <span>18</span>
-              <span class="range-dash">–</span>
-              <span>21</span>
-            </div>
-            <div class="month-year">December 2026</div>
-          </div>
-          <div class="event-card__body">
-            <h3>Bournemouth Symphony Orchestra – Last Night of the Christmas Proms</h3>
-            <p class="programme">Magic &amp; Sparkle with Joe Stilgoe</p>
-            <ul class="programme-list">
-              <li class="no-dash"><strong>18 Dec</strong> · 7:30 pm · Exeter University Great Hall, Exeter, United Kingdom · <a href="https://bsolive.com/events/christmas-proms-exeter26" target="_blank" rel="noopener">Details</a></li>
-              <li class="no-dash"><strong>19 Dec</strong> · 7:30 pm · Lighthouse, Poole, United Kingdom · <a href="https://bsolive.com/events/christmas-proms-poole26" target="_blank" rel="noopener">Details</a></li>
-              <li class="no-dash"><strong>21 Dec</strong> · 7:00 pm · Portsmouth Guildhall, Portsmouth, United Kingdom · <a href="https://bsolive.com/events/christmas-proms-portsmouth26" target="_blank" rel="noopener">Details</a></li>
-            </ul>
-          </div>
-        </div>
-
         <!-- Jan 22, 2027 -->
         <div class="event-card fade-in">
           <div class="event-card__date">
@@ -303,7 +266,7 @@
             <div class="month-year">January 2027</div>
           </div>
           <div class="event-card__body">
-            <h3>Bournemouth Symphony Orchestra – Explore the Orchestra: Sing Out!</h3>
+            <h3>Bournemouth Symphony Orchestra – Explore the Orchestra</h3>
             <div class="event-card__meta">
               <span>10:15 am &amp; 1:30 pm · Exeter University Great Hall, Exeter, United Kingdom</span>
             </div>
@@ -311,6 +274,36 @@
           </div>
           <div class="event-card__cta">
             <a href="https://bsolive.com/events/explore-the-orchestra-sing-out-exeter/" target="_blank" rel="noopener" class="btn btn--outline" style="font-size: 0.7rem; padding: 0.6rem 1.2rem;">Details</a>
+          </div>
+        </div>
+
+        <!-- Jan 24, 2027 -->
+        <div class="event-card fade-in">
+          <div class="event-card__date">
+            <div class="day">24</div>
+            <div class="month-year">January 2027</div>
+          </div>
+          <div class="event-card__body">
+            <h3>Bournemouth Symphony Orchestra – On Your Doorstep: From Dusk to Dawn</h3>
+            <div class="event-card__meta">
+              <span>2:00 pm · The Exchange, Sturminster Newton, United Kingdom</span>
+            </div>
+            <p class="programme">Haydn, Tchaikovsky, Ravel, Massenet and more</p>
+          </div>
+        </div>
+
+        <!-- Feb 25, 2027 -->
+        <div class="event-card fade-in">
+          <div class="event-card__date">
+            <div class="day">25</div>
+            <div class="month-year">February 2027</div>
+          </div>
+          <div class="event-card__body">
+            <h3>Bournemouth Symphony Orchestra – Explore the Orchestra</h3>
+            <div class="event-card__meta">
+              <span>1:30 pm · Portsmouth Guildhall, Portsmouth, United Kingdom</span>
+            </div>
+            <p class="programme">Participatory pieces for voice and orchestra, with James Redwood (composer/presenter) and Fizz Buckland (mezzo-soprano/co-presenter)</p>
           </div>
         </div>
 
@@ -345,13 +338,29 @@
           <div class="event-card__body">
             <h3>Israel Camerata Jerusalem – Felicja Blumental Festival</h3>
             <div class="event-card__meta">
-              <span>7:30 pm · Tel Aviv Museum, Recanati Auditorium, Tel Aviv, Israel</span>
+              <span>8:30 pm · Tel Aviv Museum, Recanati Auditorium, Tel Aviv, Israel</span>
             </div>
             <ul class="programme-list">
+              <li><strong>Berlioz</strong>: Excerpts from Les Nuits d'été<span class="soloist-note">Soloist: Hila Baggio (soprano)</span></li>
               <li><strong>Czerny</strong>: Piano Concerto No. 1, Op. 214<span class="soloist-note">Soloist: Robert Markham (piano)</span></li>
-              <li><strong>Beethoven</strong>: Ah! Perfido<span class="soloist-note">Soloist: TBA (soprano)</span></li>
+              <li><strong>Beethoven</strong>: Ah! Perfido<span class="soloist-note">Soloist: Hila Baggio (soprano)</span></li>
               <li><strong>Beethoven</strong>: Symphony No. 4</li>
             </ul>
+          </div>
+        </div>
+
+        <!-- Apr 29, 2027 -->
+        <div class="event-card fade-in">
+          <div class="event-card__date">
+            <div class="day">29</div>
+            <div class="month-year">April 2027</div>
+          </div>
+          <div class="event-card__body">
+            <h3>Bournemouth Symphony Orchestra – Explore the Orchestra</h3>
+            <div class="event-card__meta">
+              <span>1:30 pm · Bristol Beacon, Bristol, United Kingdom</span>
+            </div>
+            <p class="programme">Participatory pieces for voice and orchestra, with James Redwood (composer/presenter) and Fizz Buckland (mezzo-soprano/co-presenter)</p>
           </div>
         </div>
 
@@ -374,6 +383,25 @@
           </div>
           <div class="event-card__cta">
             <a href="https://www.kensingtonchamber.org/future-concerts.html" target="_blank" rel="noopener" class="btn btn--outline" style="font-size: 0.7rem; padding: 0.6rem 1.2rem;">Details</a>
+          </div>
+        </div>
+
+        <!-- May 18-19, 2027 -->
+        <div class="event-card fade-in">
+          <div class="event-card__date">
+            <div class="day day--range">
+              <span>18</span>
+              <span class="range-dash">–</span>
+              <span>19</span>
+            </div>
+            <div class="month-year">May 2027</div>
+          </div>
+          <div class="event-card__body">
+            <h3>Bournemouth Symphony Orchestra – Explore the Orchestra</h3>
+            <div class="event-card__meta">
+              <span>10:30 am &amp; 1:30 pm · Lighthouse, Poole, United Kingdom</span>
+            </div>
+            <p class="programme">Participatory pieces for voice and orchestra, with James Redwood (composer/presenter) and Fizz Buckland (mezzo-soprano/co-presenter)</p>
           </div>
         </div>
 
@@ -608,31 +636,10 @@
           </div>
         </div>
 
-        <!-- May 12, 2027 -->
-        <div class="event-card fade-in">
-          <div class="event-card__date">
-            <div class="day">12</div>
-            <div class="month-year">May 2027</div>
-          </div>
-          <div class="event-card__body">
-            <h3>Bournemouth Symphony Orchestra</h3>
-            <span class="event-subtitle">Assistant to Mark Wigglesworth</span>
-            <div class="event-card__meta">
-              <span>7:30 pm · Lighthouse, Poole, United Kingdom</span>
-            </div>
-            <ul class="programme-list">
-              <li><strong>Elgar</strong>: The Dream of Gerontius<span class="soloist-note">Soloists: Nicky Spence (tenor), Katie Bray (mezzo-soprano), Marcus Farnsworth (baritone) · Bournemouth Symphony Chorus</span></li>
-            </ul>
-          </div>
-          <div class="event-card__cta">
-            <a href="https://bsolive.com/events/elgars-dream/" target="_blank" rel="noopener" class="btn btn--outline" style="font-size: 0.7rem; padding: 0.6rem 1.2rem;">Details</a>
-          </div>
-        </div>
-
         <!-- May–Jun 2027 -->
         <div class="event-card fade-in">
           <div class="event-card__date">
-            <div class="month-year">May – June<br>2027</div>
+            <div class="month-year month-year--lg">May – June<br>2027</div>
           </div>
           <div class="event-card__body">
             <h3>The Grange Festival / Bournemouth Symphony Orchestra</h3>
